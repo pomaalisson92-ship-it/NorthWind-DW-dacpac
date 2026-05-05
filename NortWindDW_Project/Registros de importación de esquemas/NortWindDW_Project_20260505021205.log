@@ -1,0 +1,90 @@
+4/5/2026 22:12:05	Este registro contiene información acerca de la operación de importación de esquema en el proyecto 'NortWindDW_Project' del equipo 'DESKTOP-B0LD6PF' por el usuario 'DANIELA'.
+4/5/2026 22:12:05	Se inició la importación del esquema de la base de datos.
+4/5/2026 22:12:34	Recopilando credenciales de la base de datos
+4/5/2026 22:12:34	Recopilando opciones de base de datos
+4/5/2026 22:12:34	Recopilando la opción de configuración de ámbito de la base de datos genérica
+4/5/2026 22:12:34	Recopilando usuarios
+4/5/2026 22:12:34	Recopilando roles
+4/5/2026 22:12:34	Recopilando roles de aplicación
+4/5/2026 22:12:34	Recopilando pertenencias a roles
+4/5/2026 22:12:34	Recopilando grupos de archivos
+4/5/2026 22:12:34	Recopilando catálogos de texto completo
+4/5/2026 22:12:34	Recopilando ensamblados
+4/5/2026 22:12:34	Recopilando certificados
+4/5/2026 22:12:34	Recopilando claves asimétricas
+4/5/2026 22:12:34	Recopilando claves simétricas
+4/5/2026 22:12:34	Recopilando claves simétricas cifradas
+4/5/2026 22:12:34	Recopilando esquemas
+4/5/2026 22:12:34	Recopilando colecciones de esquemas XML
+4/5/2026 22:12:34	Recopilando tipos de datos definidos por el usuario
+4/5/2026 22:12:34	Recopilando tipos definidos por el usuario
+4/5/2026 22:12:34	Recopilando tipos de tabla
+4/5/2026 22:12:34	Recopilando claves únicas para tipos de tabla
+4/5/2026 22:12:34	Recopilando claves principales para tipos de tabla
+4/5/2026 22:12:36	Recopilando índices para tipos de tablas
+4/5/2026 22:12:36	Recopilando restricciones CHECK para tipos de tabla
+4/5/2026 22:12:36	Recopilando restricciones DEFAULT para tipos de tabla
+4/5/2026 22:12:36	Recopilando funciones de partición
+4/5/2026 22:12:36	Recopilando esquemas de partición
+4/5/2026 22:12:36	Recopilando funciones
+4/5/2026 22:12:36	Recopilando funciones cifradas
+4/5/2026 22:12:36	Recopilando agregados
+4/5/2026 22:12:36	Recopilando procedimientos
+4/5/2026 22:12:36	Recopilando procedimientos cifrados
+4/5/2026 22:12:36	Recopilando tablas
+4/5/2026 22:12:39	Recopilando claves principales
+4/5/2026 22:12:39	Recopilando restricciones UNIQUE
+4/5/2026 22:12:39	Recopilando claves externas
+4/5/2026 22:12:40	Recopilando restricciones DEFAULT
+4/5/2026 22:12:40	Recopilando restricciones CHECK
+4/5/2026 22:12:40	Recopilando vistas
+4/5/2026 22:12:40	Recopilando vistas cifradas
+4/5/2026 22:12:40	Recopilando índices
+4/5/2026 22:12:40	Recopilando estadísticas
+4/5/2026 22:12:40	Recopilando listas de palabras irrelevantes de índices de texto completo
+4/5/2026 22:12:40	Recopilando listas de propiedades de búsqueda
+4/5/2026 22:12:40	Recopilando propiedades de búsqueda
+4/5/2026 22:12:40	Recopilando índices de texto completo
+4/5/2026 22:12:43	Recopilando índices de almacenamiento de columnas
+4/5/2026 22:12:43	Recopilando índices espaciales
+4/5/2026 22:12:43	Recopilando índices XML
+4/5/2026 22:12:43	Recolección de índices JSON
+4/5/2026 22:12:43	Recopilando índices XML selectivos
+4/5/2026 22:12:43	Recopilando desencadenadores cifrados
+4/5/2026 22:12:43	Recopilando desencadenadores
+4/5/2026 22:12:43	Recopilando DDL triggers cifrados y de CLR
+4/5/2026 22:12:43	Recopilando DDL triggers
+4/5/2026 22:12:43	Creación de la restricción perimetral en curso
+4/5/2026 22:12:43	Recopilando sinónimos
+4/5/2026 22:12:43	Recopilando valores predeterminados
+4/5/2026 22:12:43	Recopilando enlaces UDDT de restricción de datos
+4/5/2026 22:12:43	Recopilando reglas
+4/5/2026 22:12:43	Recopilando enlaces UDDT de restricción de datos
+4/5/2026 22:12:43	Recopilando tipos de mensaje
+4/5/2026 22:12:43	Recopilando colas
+4/5/2026 22:12:43	Recopilando contratos
+4/5/2026 22:12:43	Recopilando servicios
+4/5/2026 22:12:43	Recopilando notificaciones de eventos
+4/5/2026 22:12:43	Recopilando enlaces de servicio remoto
+4/5/2026 22:12:43	Recopilando prioridades de Broker
+4/5/2026 22:12:43	Recopilando firmas
+4/5/2026 22:12:43	Recopilando opciones de compresión
+4/5/2026 22:12:43	Recopilando tipos de secuencia
+4/5/2026 22:12:43	Recopilando directivas de seguridad
+4/5/2026 22:12:43	Recopilar claves de cifrado de columna
+4/5/2026 22:12:43	Recopilando claves maestras de columna
+4/5/2026 22:12:43	Recopilando orígenes de datos externos
+4/5/2026 22:12:43	Recopilando formatos de archivo externos
+4/5/2026 22:12:43	Recopilando modelos externos
+4/5/2026 22:12:43	Recopilando tablas externas
+4/5/2026 22:12:43	Recopilando opciones de compresión de índice XML
+4/5/2026 22:12:43	Recopilando propiedades extendidas
+4/5/2026 22:12:43	Recopilando ensamblados
+4/5/2026 22:12:43	Recopilando credenciales
+4/5/2026 22:12:43	Recopilando inicios de sesión
+4/5/2026 22:12:43	Recopilando auditorías de servidor
+4/5/2026 22:12:44	Buscando elementos duplicados en el proyecto
+4/5/2026 22:12:44	Ha finalizado el procesamiento de los elementos duplicados
+4/5/2026 22:12:45	Finalizó la importación de la base de datos.
+4/5/2026 22:12:45	Se guardó un resumen de la importación en la siguiente ubicación: C:\Users\DANIELA\Documents\SQL Server Management Studio 22\ProyectoDW\NortWindDW_Project\NortWindDW_Project\Registros de importación de esquemas\NortWindDW_Project_20260505021205.log
+4/5/2026 22:12:45	Haga clic en Finalizar para continuar...

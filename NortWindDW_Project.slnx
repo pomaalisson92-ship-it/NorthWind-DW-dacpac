@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NortWindDW_Project/NortWindDW_Project.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
